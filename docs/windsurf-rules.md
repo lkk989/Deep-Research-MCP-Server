@@ -1,10 +1,10 @@
 ---
-description: Deep Research MCP Server – Windsurf rules and integration guide
+description: Deep Research MCP Server – Rules and integration guide
 ---
 
 # Deep Research MCP Server – Rules for Contributors
 
-This document explains repo layout, environment, Gemini usage, search provider priority/fallbacks, and safe contribution steps for Windsurf users.
+This document explains repo layout, environment, Gemini usage, search provider priority/fallbacks, and safe contribution steps for users.
 
 - __Repo__: `deep-research-mcp-server/`
 - __Stack__: Node.js 22.x, TypeScript 5.x
